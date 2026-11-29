@@ -57,5 +57,5 @@ SHC100 launch (26 Nov 2026) was covered by *Dhaka Tribune* (front page), *The Fi
 ### 📫 Contact
 
 - Email: mdarifhossain089@gmail.com
-- LinkedIn: <!-- add your LinkedIn URL -->
+- LinkedIn: [linkedin.com/in/ariffokka](https://www.linkedin.com/in/ariffokka/)
 - Upwork: <!-- add your Upwork profile URL -->
