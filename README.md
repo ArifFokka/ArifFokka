@@ -1,6 +1,6 @@
 # Hi, I'm Arif 👋
 
-**SAP ABAP & Integration Developer · Oracle / PostgreSQL Developer · Python (FastAPI)**
+**SAP ABAP & Integration Developer · Oracle APEX / PL-SQL Developer · Python (FastAPI)**
 
 I build the glue between ERP systems and the rest of the business: SAP S/4HANA OData services,
 Python middleware APIs, Oracle PL/SQL back ends, and migrations of legacy Oracle Forms to modern web stacks.
@@ -14,6 +14,7 @@ Python middleware APIs, Oracle PL/SQL back ends, and migrations of legacy Oracle
 
 - **SAP S/4HANA integration**: custom OData services (SEGW, deep insert, CSRF flow), SICF REST handlers, ABAP reports (ALV, BAPI, SmartForms), batch jobs
 - **Integration middleware**: Python **FastAPI** services that connect external systems to SAP and Oracle, with JWT auth, schedulers, retry/status tracking and SMS/OTP notifications
+- **Oracle APEX applications**: full business apps (ERP modules, regulatory systems, hospital management) with interactive reports/grids, dynamic actions, REST/JSON, AJAX and BI Publisher reports
 - **Oracle Forms → Web migration**: converting `.fmb` forms into PostgreSQL/PL-SQL functions that return JSON for a web front end, using a repeatable playbook (read, create, update, delete, LOVs, master-detail)
 - **Database engineering**: Oracle 19c, PL/SQL packages, PostgreSQL, query tuning, data migration and reconciliation
 - **Reporting & BI**: Tableau, Power BI, Oracle BI Publisher
@@ -28,6 +29,7 @@ Python middleware APIs, Oracle PL/SQL back ends, and migrations of legacy Oracle
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle_19c-F80000?style=flat&logo=oracle&logoColor=white)
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat&logo=oracle&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=flat&logo=oracle&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
@@ -39,7 +41,8 @@ Python middleware APIs, Oracle PL/SQL back ends, and migrations of legacy Oracle
 |---|---|---|
 | **Hospital → SAP order integration** | External hospital orders hit a REST API, are stored in Oracle instantly, then pushed to SAP S/4HANA as sales orders via OData deep insert in the background; status tracking, scheduled retry of pending orders, invoice pull-back, OTP/SMS | FastAPI, Oracle 19c, SAP OData (SEGW), ABAP, JWT, APScheduler |
 | **Hotel PMS modernisation** | Migrating ~30 Oracle Forms screens (reservations, rates calendar, folios, room status, guest history) to PostgreSQL functions returning JSON for a new web UI | Oracle Forms, PostgreSQL, PL/pgSQL, JSONB |
-| **Pharma ERP & regulatory systems** | ERP modules and DGDA regulatory annexure system; sales data analysis (IMS, MSP, 4P) | Oracle, PL/SQL, BI Publisher, SAP |
+| **Pharma ERP & regulatory systems** | ERP modules and DGDA regulatory annexure system; sales data analysis (IMS, MSP, 4P) | Oracle APEX, PL/SQL, BI Publisher, JavaScript |
+| **Hospital management system** | Patient, billing and clinical modules for an eye hospital, built as an Oracle APEX application | Oracle APEX, PL/SQL, JSON |
 
 ### 🎓 Education
 
