@@ -27,7 +27,7 @@ Python middleware APIs, Oracle PL/SQL back ends, and migrations of legacy Oracle
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Go Fiber](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Go Fiber](https://img.shields.io/badge/Go%20Fiber-00ACD7?style=flat&logo=go&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle_19c-F80000?style=flat&logo=oracle&logoColor=white)
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat&logo=oracle&logoColor=white)
 ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=flat&logo=oracle&logoColor=white)
