@@ -40,7 +40,7 @@ Python middleware APIs, Oracle PL/SQL back ends, and migrations of legacy Oracle
 | Project | What it does | Stack |
 |---|---|---|
 | **Real-time SAP order integration for a nationwide pharma ordering app** (live since 2026) | I built the ERP-side integration API that a chemist-shop ordering app and a hospital ordering channel use to place orders: JWT login, customer registration, order intake saved instantly in Oracle, background posting to SAP S/4HANA as sales orders via OData deep insert, then bulk pull-back of invoices and collection status with acknowledgement so no order is lost. A separate order-confirmation API hands SAP sales-order details to the DIDS notification system. Scheduled retry jobs, health checks and SMS/OTP included | FastAPI, Oracle 19c, SAP OData (SEGW), ABAP, JWT, APScheduler |
-| **Hotel PMS modernisation** | Migrating ~30 Oracle Forms screens (reservations, rates calendar, folios, room status, guest history) to PostgreSQL functions returning JSON for a new web UI | Oracle Forms, PostgreSQL, PL/pgSQL, JSONB |
+| **Hotel modernisation** | Migrating Oracle Forms screens to PostgreSQL functions returning JSON for a new web UI | Oracle Forms, PostgreSQL, PL/pgSQL, JSONB |
 | **Pharma ERP & regulatory systems** | ERP modules and DGDA regulatory annexure system; sales data analysis (IMS, MSP, 4P) | Oracle APEX, PL/SQL, BI Publisher, JavaScript |
 | **Hospital management system** | Patient, billing and clinical modules for an eye hospital, built as an Oracle APEX application | Oracle APEX, PL/SQL, JSON |
 
